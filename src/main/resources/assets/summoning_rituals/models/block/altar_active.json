@@ -1,0 +1,6 @@
+{
+  "parent": "summoning_rituals:block/altar",
+  "textures": {
+    "texture": "summoning_rituals:block/altar_active"
+  }
+}

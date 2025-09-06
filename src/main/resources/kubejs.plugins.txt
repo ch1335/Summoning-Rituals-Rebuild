@@ -1,0 +1,1 @@
+com.almostreliable.summoningRituals.compat.kubejs.SRKubejsPlugin
